@@ -37,7 +37,7 @@ Vitest · Jest · Playwright · Git · GitHub Actions · AWS EC2 · Vercel
 
 셀프세차장 예약 서비스  
 **Stack** · `React` · `Redux Toolkit` · `Java` · `Spring Boot` · `JPA` · `MariaDB`  
-**Role** · 6인 팀(2023.09~11) · 사용자 예약 화면·상태 관리·API 연동  
+**Role** · 6인 팀 · 프로젝트 2023.09.14–12.02 (USER FE 팀 구현 기록 09.14–11.17) · 사용자 예약 화면·상태 관리·API 연동<br>
 **Highlights** · 예약 조건별 상태 관리 및 서버 검증 기준 조율  
 **개인 개선(2026)** · Query Key 통합으로 예약 흐름의 정보 API 요청 45.5% 감소 · 중복 예약 저장 방지
 
